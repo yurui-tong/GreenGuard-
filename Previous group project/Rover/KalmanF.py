@@ -22,7 +22,7 @@ class kal_fil:
         ])
 
         self.kf.P *= 5
-        self.kf.Q = np.eye(6) * 0.05
+        self.kf.Q = np.eye(6) * 0.005
        
         # Measurement noise
         self.R_pos = np.diag([0.5, 0.5])   # GPS Noise (meters)
